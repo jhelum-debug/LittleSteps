@@ -8,7 +8,7 @@
 
 Study Planning & Progress Tracker · Minimal, calm, intelligent.
 
-[Brand identity and design standard](docs/branding/BRAND_STANDARD.md) · [Logo and app icon concept](docs/branding/little-steps-logo.svg)
+[Logo and app icon concept](docs/branding/little-steps-logo.svg)
 
 A free, advertisement-free, offline-first Android study planner that helps learners turn a large backlog into manageable daily actions. Built for any course, examination or personal learning goal — not just one syllabus.
 
@@ -158,6 +158,3 @@ See [contribution guide](docs/CONTRIBUTING.md) for reporting guidance.
 
 The intended project licence is GNU General Public License v3.0. Third-party components retain their own licences; compatibility and notices will be reviewed before source publication.
 
-## Presentation and branding
-
-[Brand standard](docs/branding/BRAND_STANDARD.md) · [README presentation implementation register](docs/PRESENTATION_REGISTER.md)
