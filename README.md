@@ -1,8 +1,14 @@
 # Little Steps — Android Study Planner & Backlog Tracker
 
+![Little Steps — Small steps. Meaningful progress.](docs/branding/little-steps-hero-v1.svg)
+
 ![Development status: alpha](https://img.shields.io/badge/status-early%20development-orange) ![Platform: Android](https://img.shields.io/badge/platform-Android-7863BE) ![Offline-first](https://img.shields.io/badge/design-offline--first-blue)
 
 **Small steps. Meaningful progress.**
+
+Study Planning & Progress Tracker · Minimal, calm, intelligent.
+
+[Brand identity and design standard](docs/branding/BRAND_STANDARD.md) · [Logo and app icon concept](docs/branding/little-steps-logo.svg)
 
 A free, advertisement-free, offline-first Android study planner that helps learners turn a large backlog into manageable daily actions. Built for any course, examination or personal learning goal — not just one syllabus.
 
