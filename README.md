@@ -1,6 +1,6 @@
 # Little Steps — Android Study Planner & Backlog Tracker
 
-![Development status: alpha](https://img.shields.io/badge/status-early%20development-orange) ![Platform: Android](https://img.shields.io/badge/platform-Android-3DDC84) ![Offline-first](https://img.shields.io/badge/design-offline--first-blue)
+![Development status: alpha](https://img.shields.io/badge/status-early%20development-orange) ![Platform: Android](https://img.shields.io/badge/platform-Android-7863BE) ![Offline-first](https://img.shields.io/badge/design-offline--first-blue)
 
 **Small steps. Meaningful progress.**
 
