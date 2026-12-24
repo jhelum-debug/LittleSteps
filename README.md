@@ -32,7 +32,7 @@ flowchart LR
 
 ## Design preview
 
-![Illustrative Little Steps Android study dashboard, dual deadline countdown and study progress heatmap](docs/images/study-concept.svg)
+![Illustrative Little Steps Android study dashboard, dual deadline countdown and study progress heatmap](docs/images/study-concept-indigo-v2.svg)
 
 *Concept illustration with synthetic data; not a screenshot of an available release.*
 
