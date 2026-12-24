@@ -1,4 +1,6 @@
-# Little Steps
+# Little Steps — Android Study Planner & Backlog Tracker
+
+![Development status: alpha](https://img.shields.io/badge/status-early%20development-orange) ![Platform: Android](https://img.shields.io/badge/platform-Android-3DDC84) ![Offline-first](https://img.shields.io/badge/design-offline--first-blue)
 
 **Small steps. Meaningful progress.**
 
@@ -30,6 +32,10 @@ flowchart LR
 
 ## Design preview
 
+![Illustrative Little Steps Android study dashboard, dual deadline countdown and study progress heatmap](docs/images/study-concept.svg)
+
+*Concept illustration with synthetic data; not a screenshot of an available release.*
+
 The following is a conceptual preview of the intended beginner-friendly flow, not a screenshot of a released application.
 
 | Home | Study planning | Progress |
@@ -39,6 +45,27 @@ The following is a conceptual preview of the intended beginner-friendly flow, no
 | See your next action | Practice time | Remaining workload |
 
 The design direction is to use clear everyday language, consistent sliding panels, responsive phone and tablet layouts, accessible controls and smooth transitions. Existing advanced features should remain available without overwhelming new users.
+
+
+## Find the right study workflow
+
+Little Steps is being developed as an Android study planner, lecture backlog tracker, exam countdown and daily study target calculator. It is intended for school students, university learners, self-study and competitive exam preparation, including NEET, JEE, UPSC, CUET, GATE, SSC and banking exams. It is syllabus-independent and does not bundle exam courses or lecture content.
+
+- **Backlog management:** organize pending lectures, chapters, subjects and deadlines.
+- **Study productivity:** plan study hours, track lecture completion, review study activity and adjust daily goals.
+- **Exam preparation:** countdown widgets, syllabus progress, revision planning and workload estimates are part of the product direction.
+- **Android personalization:** home-screen study widgets, adaptive layouts, theme customization, progress rings and appearance presets.
+- **Privacy-first learning:** local study data, offline-first operation, no compulsory login and no advertisements.
+
+## Frequently asked questions
+
+**Is Little Steps a NEET backlog tracker?** It is designed to support NEET preparation as well as other examinations and independent learning goals through customizable study workspaces.
+
+**Can I use it offline?** Core study tracking is designed for offline use. Optional future network features must not be required for ordinary tracking.
+
+**Is an APK available?** Public release is pending. Check [GitHub Releases](https://github.com/jhelum-debug/LittleSteps/releases) for published builds when available.
+
+**Is the source code available?** Publication is planned after privacy, security and licence checks. The intended licence is GPL-3.0; this is not a claim that the source is already published.
 
 ## Architecture
 
