@@ -14,6 +14,12 @@ A free, advertisement-free, offline-first Android study planner that helps learn
 
 > **Project status:** Early development / alpha. This README introduces the project; the application source and downloadable release are pending publication. Some features described below have been tested in development builds, but are not yet available in this repository.
 
+[Features](#what-little-steps-does) · [Showcase](#design-preview) · [Getting started](#getting-started) · [Privacy](#privacy-and-principles) · [Roadmap](#roadmap) · [FAQ](#frequently-asked-questions) · [Contributing](#contributing)
+
+## Why Little Steps?
+
+A large lecture backlog can make it difficult to decide what to study today. Little Steps aims to turn remaining work and deadlines into manageable daily targets, show measurable progress, and keep the next action visible without requiring a cloud account.
+
 ## What Little Steps does
 
 | Area | Development preview |
@@ -52,6 +58,24 @@ The following is a conceptual preview of the intended beginner-friendly flow, no
 
 The design direction is to use clear everyday language, consistent sliding panels, responsive phone and tablet layouts, accessible controls and smooth transitions. Existing advanced features should remain available without overwhelming new users.
 
+
+### Phone, tablet and appearance concepts
+
+![Illustrative dark and light phone study plans and expanded tablet information layout](docs/images/little-steps-phone-tablet-concepts.svg)
+
+### Android widget showcase
+
+![Illustrative dual countdown, weekly progress widget and Daily Brief](docs/images/little-steps-widget-gallery.svg)
+
+### Appearance Studio and focus experiences
+
+![Illustrative Lavender appearance settings, Study Island session and StandBy display](docs/images/little-steps-appearance-focus-concepts.svg)
+
+All images above are static concept illustrations with synthetic values, not screenshots from a released APK. Actual device screenshots, adaptive layout verification and animated recordings are pending.
+
+## Getting started
+
+Public APK and source publication are pending. Follow [GitHub Releases](https://github.com/jhelum-debug/LittleSteps/releases) for actual downloads and version-specific instructions. See the [beginner guide](docs/GETTING_STARTED.md) for the intended study workflow.
 
 ## Find the right study workflow
 
@@ -118,10 +142,22 @@ flowchart TD
 
 Little Steps is designed around local ownership of study data, no advertisements, no compulsory account and no mandatory subscription. Optional online capabilities must not make ordinary study tracking dependent on a network connection.
 
+[Privacy and security principles](docs/PRIVACY_AND_SECURITY.md)
+
 ## Contributing
 
 Bug reports, accessibility feedback, design proposals and ideas for making study planning easier are welcome through [GitHub Issues](https://github.com/jhelum-debug/LittleSteps/issues). Please do not include private study records, paid course content or credentials in reports. Contribution and build instructions will accompany the source release.
 
+See [contribution guide](docs/CONTRIBUTING.md) for reporting guidance.
+
+## Release history
+
+[Development milestones and release history](docs/RELEASE_HISTORY.md). No public APK release is claimed.
+
 ## Licence
 
 The intended project licence is GNU General Public License v3.0. Third-party components retain their own licences; compatibility and notices will be reviewed before source publication.
+
+## Presentation and branding
+
+[Brand standard](docs/branding/BRAND_STANDARD.md) · [README presentation implementation register](docs/PRESENTATION_REGISTER.md)
